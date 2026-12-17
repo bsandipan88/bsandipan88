@@ -1,6 +1,6 @@
 # Sandipan Banerjee
 
-Senior Technical Program Manager and Technical Product Manager with 12+ years in software: distributed databases, live-service games and an AI-assisted Web3 product. Based in Kolkata, India. Open to Senior and Staff TPM, AI TPM and AI PM roles, remote or with relocation.
+Senior Technical Program Manager and Technical Product Manager with 12+ years in software: distributed databases, live-service games and an AI-assisted Web3 product. Based in India. Open to Senior and Staff TPM, AI TPM and AI PM roles, remote or with relocation.
 
 ## Selected work
 
