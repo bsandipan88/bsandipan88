@@ -7,7 +7,7 @@ Senior Technical Program Manager and Technical Product Manager with 12+ years in
 | Where | What I did | Result |
 |---|---|---|
 | Cockroach Labs | Ran a large-scale cluster test program across several engineering teams | Met its objective; the scale milestone was publicly announced |
-| Cockroach Labs | Built the Customer Workload Intake process with Sales, Field, Test and Support Engineering | New enterprise customers onboarded; existing ones renewed with larger workloads |
+| | Built the Customer Workload Intake process with Sales, Field, Test and Support Engineering | New enterprise customers onboarded; existing ones renewed with larger workloads |
 | ETO Gruppe (Cawaena) | Took the product to MVP as TPM and Product Owner; delivered an LLM transaction-integrity layer with golden evaluation sets, shadow mode, staged rollout, human review and a rules fallback | MVP soft-launched, with usage tracked in Amplitude, Google Analytics and Firebase |
 | Zynga (CSR2) | Senior Technical Producer on a weekly live-ops release train | Player segmentation feature met its revenue target |
 | Deca Games | TPM across a portfolio of live games | Weekly backend releases with same-day hotfixes |
